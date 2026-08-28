@@ -1,4 +1,4 @@
-# TCS vs Infosys — Competitive Search Demand Analysis
+# AI Assisted TCS vs Infosys — Competitive Search Demand Analysis
 
 ## 📊 Project Overview
 
